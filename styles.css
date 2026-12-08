@@ -995,3 +995,8 @@ h1, h2, h3 { letter-spacing: -0.025em; }
 .press-kit-cover .locked-stamp { left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-6deg); }
 .press-kit-actions .button-outline { color: var(--ink); border-color: var(--ink); background: transparent; }
 .press-kit-actions .button-outline:hover { background: var(--ink); color: var(--white); }
+
+/* Released game: green status dot */
+.status-live { background: rgba(34, 197, 94, 0.12); border-color: rgba(34, 197, 94, 0.35); }
+.status-live .status-dot { background: #22c55e; box-shadow: 0 0 8px #22c55e; }
+.press-kit-cover .status-live { background: var(--white); }

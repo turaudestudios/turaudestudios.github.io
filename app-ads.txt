@@ -1,5 +1,5 @@
 # app-ads.txt for Turaude Studios (developer website https://turaudestudios.github.io)
-# Apps: Stormmorph (com.turaudestudios.stormmorph). Mediation: Unity LevelPlay.
+# Apps: Stormmorph (com.turaudestudios.stormmorph), Drift-Oh (com.turaudestudios.driftoh). Mediation: Unity LevelPlay.
 OWNERDOMAIN=turaudestudios.github.io
 
 # Direct relationships

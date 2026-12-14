@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 560" role="img" aria-label="Drift-Oh logo drawn in line art: a bold letter D in front of a striped sunset, with skid-mark swooshes">
+<rect width="780" height="560" fill="#f9efe0"/>
+<defs><clipPath id="sky"><rect width="780" height="435"/></clipPath></defs>
+<g clip-path="url(#sky)">
+<circle cx="400" cy="300" r="160" fill="#ff8300" stroke="#111" stroke-width="8"/>
+<g fill="#f9efe0"><rect x="200" y="318" width="400" height="10"/><rect x="200" y="350" width="400" height="14"/><rect x="200" y="386" width="400" height="18"/><rect x="200" y="420" width="400" height="22"/></g>
+</g>
+<path d="M0 435L780 435 780 560H0Z" fill="#e6dacb"/><path d="M0 435H780" stroke="#111" stroke-width="6"/><path d="M0 475L780 475M0 515L780 515" stroke="#cebfac" stroke-width="3"/>
+<g fill="#171717"><path d="M30 360h70v75H30z"/><path d="M108 330h56v105h-56z"/><path d="M628 344h62v91h-62z"/><path d="M698 372h56v63h-56z"/></g>
+<g fill="#fff6ea"><path d="M46 378h14v18H46zM72 378h14v18H72zM122 348h12v16h-12zM142 348h12v16h-12zM122 378h12v16h-12zM644 362h14v18h-14zM668 362h14v18h-14zM644 394h14v18h-14zM716 390h14v16h-14z"/></g>
+<g transform="translate(400 290) scale(.82) skewX(-12)">
+<path fill-rule="evenodd" fill="#111" transform="translate(12 12)" d="M-130 -150H10C110 -150 165 -85 165 0 165 85 110 150 10 150H-130ZM-55 -82V82H4C55 82 86 48 86 0 86 -48 55 -82 4 -82Z"/>
+<path fill-rule="evenodd" fill="#fff6ea" stroke="#111" stroke-width="10" stroke-linejoin="round" d="M-130 -150H10C110 -150 165 -85 165 0 165 85 110 150 10 150H-130ZM-55 -82V82H4C55 82 86 48 86 0 86 -48 55 -82 4 -82Z"/>
+</g>
+<g fill="none" stroke-linecap="round">
+<path stroke="#111" stroke-width="18" d="M90 470C260 420 430 470 600 400 650 380 690 360 720 340"/>
+<path stroke="#ff8300" stroke-width="12" d="M70 500C250 452 440 500 620 430 664 412 700 394 730 376"/>
+</g>
+<g fill="#fff6ea" stroke="#111" stroke-width="6"><circle cx="96" cy="452" r="22"/><circle cx="62" cy="432" r="16"/><circle cx="130" cy="430" r="14"/></g>
+<g fill="#ff8300"><path d="M640 170l31-16 16 27-31 15z"/><path d="M120 190l33-15 17 31-33 16z"/><circle cx="680" cy="250" r="11"/><circle cx="190" cy="110" r="10"/></g>
+<g fill="#111"><path d="M600 100l28-18 18 25-29 21z"/><path d="M150 268l25-18 20 26-31 17z"/></g>
+</svg>

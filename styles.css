@@ -331,6 +331,8 @@ h1, h2, h3 { letter-spacing: -0.025em; }
 }
 .accent-storm { --accent: #0097a7; }
 .accent-drift { --accent: #d97706; }
+.accent-matter { --accent: #e0558f; }
+.accent-gulmohar { --accent: #d4452c; }
 .game-card:hover {
   transform: translateY(-8px);
   box-shadow: 10px 10px 0 var(--accent);
@@ -954,6 +956,11 @@ h1, h2, h3 { letter-spacing: -0.025em; }
   .shot-grid, .press-downloads { grid-template-columns: 1fr; }
 }
 .storm-page .detail-left h1 { font-size: clamp(58px, 15vw, 165px); }
+
+/* PC game pages: a 16:9 trailer above the screenshots */
+.trailer-block { margin-bottom: 55px; max-width: 1100px; }
+.short-frame.trailer-frame { aspect-ratio: 16/9; }
+.storm-page.pc-game-page .detail-left h1 { font-size: clamp(52px, 9vw, 150px); }
 
 /* Locked game */
 .game-card.is-locked { cursor: not-allowed; user-select: none; }

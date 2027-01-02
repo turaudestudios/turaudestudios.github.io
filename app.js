@@ -116,5 +116,5 @@ document.addEventListener('keydown',e=>{
 });
 
 
-document.querySelectorAll('[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(b.dataset.yt)+'?autoplay=1&rel=0';f.title='Stormmorph short';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceChildren(f);b.style.cursor='default';},{once:true}));
+document.querySelectorAll('[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(b.dataset.yt)+'?autoplay=1&rel=0';f.title=b.dataset.title||'Stormmorph short';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceChildren(f);b.style.cursor='default';},{once:true}));
 document.querySelectorAll('[data-drive]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://drive.google.com/file/d/'+encodeURIComponent(b.dataset.drive)+'/preview';f.title=b.dataset.title||'Trailer';f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;b.replaceChildren(f);b.style.cursor='default';},{once:true}));

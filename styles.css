@@ -956,6 +956,7 @@ h1, h2, h3 { letter-spacing: -0.025em; }
   .shot-grid, .press-downloads { grid-template-columns: 1fr; }
 }
 .storm-page .detail-left h1 { font-size: clamp(58px, 15vw, 165px); }
+.drift-page .detail-left h1 { letter-spacing: .025em; font-variant-ligatures: none; }	/* "rift" runs together at the usual tight spacing */
 
 /* PC game pages: a 16:9 trailer above the screenshots */
 .trailer-block { margin-bottom: 55px; max-width: 1100px; }
